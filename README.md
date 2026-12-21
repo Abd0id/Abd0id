@@ -7,6 +7,7 @@
 Building intelligent AI/ML applications, end-to-end data pipelines, and scalable backend systems.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdellah-idfath/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://abd0id.github.io/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdellah.idfath.dev@gmail.com)
 [![Location](https://img.shields.io/badge/Morocco-006233?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
